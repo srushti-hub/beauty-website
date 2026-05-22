@@ -1,0 +1,212 @@
+
+    
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Oily Skin Remedies</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #e6f2f0;
+        }
+
+        h1 {
+            margin-top: 30px;
+        }
+
+        .slider {
+            width: 60%;
+            margin: auto;
+            position: relative;
+        }
+
+        .slide {
+            display: none;
+        }
+
+        img {
+            width: 90%;
+            height: 300px;
+            border-radius: 10px;
+        }
+
+        .info {
+            margin-top: 10px;
+        }
+
+        ul {
+            text-align: left;
+            display: inline-block;
+        }
+
+        .btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        .prev { left: 0; }
+        .next { right: 0; }
+
+        .back-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #874caf;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🌿 Oily Skin Remedies</h1>
+
+<div class="slider">
+
+    <!-- Slide 1 -->
+    <div class="slide">
+        <img src="lemon.jpg">
+        <div class="info">
+            <b>Lemon & Honey</b>
+            <p><b>What to use:</b></p>
+            <ul>
+                <li>1 tsp lemon juice</li>
+                <li>1 tbsp honey</li>
+            </ul>
+
+            <p><b>How to make:</b></p>
+            <ul>
+                <li>Mix lemon and honey</li>
+                <li>Apply on face</li>
+                <li>Leave for 10–15 minutes</li>
+                <li>Wash with cool water</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+        <img src="aloe.jpg">
+        <div class="info">
+            <b>Aloe Vera</b>
+            <p><b>What to use:</b></p>
+            <ul>
+                <li>Fresh aloe vera gel</li>
+            </ul>
+
+            <p><b>How to make:</b></p>
+            <ul>
+                <li>Apply gel directly</li>
+                <li>Leave for 20 minutes</li>
+                <li>Wash with water</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+        <img src="cucumber.jpg">
+        <div class="info">
+            <b>Cucumber</b>
+            <p><b>What to use:</b></p>
+            <ul>
+                <li>Fresh cucumber</li>
+            </ul>
+
+            <p><b>How to make:</b></p>
+            <ul>
+                <li>Apply slices or juice</li>
+                <li>Leave for 15 minutes</li>
+                <li>Rinse with water</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="slide">
+        <img src="multani.jpg">
+        <div class="info">
+            <b>Multani Mitti</b>
+            <p><b>What to use:</b></p>
+            <ul>
+                <li>2 tbsp multani mitti</li>
+                <li>Rose water</li>
+            </ul>
+
+            <p><b>How to make:</b></p>
+            <ul>
+                <li>Make a paste</li>
+                <li>Apply evenly</li>
+                <li>Let it dry</li>
+                <li>Wash with cool water</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slide 5 -->
+    <div class="slide">
+        <img src="tomato.jpg">
+        <div class="info">
+            <b>Tomato</b>
+            <p><b>What to use:</b></p>
+            <ul>
+                <li>1 tomato</li>
+            </ul>
+
+            <p><b>How to make:</b></p>
+            <ul>
+                <li>Rub or mash tomato</li>
+                <li>Apply on face</li>
+                <li>Leave for 10–15 minutes</li>
+                <li>Wash with water</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Buttons -->
+    <button class="btn prev" onclick="changeSlide(-1)">❮</button>
+    <button class="btn next" onclick="changeSlide(1)">❯</button>
+
+</div>
+
+<!-- Back Button -->
+<a href="oily.html" class="back-btn">⬅ Back</a>
+
+<script>
+let index = 0;
+showSlide(index);
+
+function changeSlide(n) {
+    showSlide(index += n);
+}
+
+function showSlide(n) {
+    let slides = document.getElementsByClassName("slide");
+
+    if (n >= slides.length) index = 0;
+    if (n < 0) index = slides.length - 1;
+
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+
+    slides[index].style.display = "block";
+}
+</script>
+
+</body>
+</html>
+
+    

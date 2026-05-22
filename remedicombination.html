@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Combination Skin Remedies</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f5e6d3;
+        }
+
+        h1 {
+            margin-top: 30px;
+        }
+
+        .slider {
+            width: 60%;
+            margin: auto;
+            position: relative;
+        }
+
+        .slide {
+            display: none;
+        }
+
+        img {
+            width: 100%;
+            height: 300px;
+            border-radius: 10px;
+        }
+
+        .info {
+            margin-top: 10px;
+        }
+
+        ul {
+            text-align: left;
+            display: inline-block;
+        }
+
+        .btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        .prev { left: 0; }
+        .next { right: 0; }
+
+        .back-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #874caf;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🌿 Combination Skin Remedies</h1>
+
+<div class="slider">
+
+    <!-- Slide 1 -->
+    <div class="slide">
+        <img src="aloe.jpg">
+        <div class="info">
+            <b>Aloe Vera</b>
+
+            <p><b>What to use:</b></p>
+            <ul>
+                <li>Fresh aloe vera gel</li>
+            </ul>
+
+            <p><b>How to make:</b></p>
+            <ul>
+                <li>Apply directly on skin</li>
+                <li>Leave for 20 minutes</li>
+                <li>Wash with cool water</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+        <img src="cucumber.jpg">
+        <div class="info">
+            <b>Cucumber Remedy</b>
+
+            <p><b>What to use:</b></p>
+            <ul>
+                <li>Fresh cucumber</li>
+            </ul>
+
+            <p><b>How to make:</b></p>
+            <ul>
+                <li>Blend cucumber into juice</li>
+                <li>Apply on face</li>
+                <li>Leave for 15 minutes</li>
+                <li>Wash with water</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+        <img src="honey.jpg">
+        <div class="info">
+            <b>Honey Remedy</b>
+
+            <p><b>What to use:</b></p>
+            <ul>
+                <li>1 tbsp honey</li>
+            </ul>
+
+            <p><b>How to make:</b></p>
+            <ul>
+                <li>Apply evenly on face</li>
+                <li>Leave for 15 minutes</li>
+                <li>Rinse with warm water</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="slide">
+        <img src="oats.jpg">
+        <div class="info">
+            <b>Oatmeal Remedy</b>
+
+            <p><b>What to use:</b></p>
+            <ul>
+                <li>2 tbsp oats</li>
+                <li>Milk or water</li>
+            </ul>
+
+            <p><b>How to make:</b></p>
+            <ul>
+                <li>Make a smooth paste</li>
+                <li>Apply gently on skin</li>
+                <li>Leave for 10 minutes</li>
+                <li>Wash with water</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slide 5 -->
+    <div class="slide">
+        <img src="rosewater.jpg">
+        <div class="info">
+            <b>Rose Water</b>
+
+            <p><b>What to use:</b></p>
+            <ul>
+                <li>Rose water</li>
+                <li>Cotton pad</li>
+            </ul>
+
+            <p><b>How to make:</b></p>
+            <ul>
+                <li>Apply with cotton pad</li>
+                <li>Leave for few minutes</li>
+                <li>No need to wash</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Buttons -->
+    <button class="btn prev" onclick="changeSlide(-1)">❮</button>
+    <button class="btn next" onclick="changeSlide(1)">❯</button>
+
+</div>
+
+<!-- Back Button -->
+<a href="combination.html" class="back-btn">⬅ Back</a>
+
+<script>
+let index = 0;
+showSlide(index);
+
+function changeSlide(n) {
+    showSlide(index += n);
+}
+
+function showSlide(n) {
+    let slides = document.getElementsByClassName("slide");
+
+    if (n >= slides.length) index = 0;
+    if (n < 0) index = slides.length - 1;
+
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+
+    slides[index].style.display = "block";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dry Skin Remedies</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #e6f2f0;
+        }
+
+        h1 {
+            margin-top: 30px;
+        }
+
+        .slider {
+            width: 60%;
+            margin: auto;
+            position: relative;
+        }
+
+        .slide {
+            display: none;
+        }
+
+        img {
+            width: 90%;
+            height: 300px;
+            border-radius: 10px;
+        }
+
+        .info {
+            margin-top: 10px;
+        }
+
+        ul {
+            text-align: left;
+            display: inline-block;
+        }
+
+        .btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        .prev { left: 0; }
+        .next { right: 0; }
+
+        .back-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #874caf;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 25px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<h1>🌿 Dry Skin Home Remedies</h1>
+
+<div class="slider">
+
+    <!-- Slide 1 -->
+    <div class="slide">
+    <img src="turmeric.jpg">
+    <div class="info">
+        <b>Turmeric Remedy</b><br><br>
+
+        <b>What to use:</b>
+        <ol>
+            <li>1 tsp turmeric</li>
+            <li>2 tbsp milk</li>
+        </ol>
+
+        <b>How to make:</b>
+        <ol>
+            <li>Mix turmeric with milk</li>
+            <li>Apply on face for 10–15 minutes</li>
+            <li>Wash with lukewarm water</li>
+        </ol>
+    </div>
+</div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+    <img src="aloe.jpg">
+    <div class="info">
+        <b>Aloe Vera</b><br><br>
+
+        <b>What to use:</b>
+        <ol>
+            <li>Fresh aloe vera gel</li>
+        </ol>
+
+        <b>How to make:</b>
+        <ol>
+            <li>Extract fresh gel</li>
+            <li>Apply directly on skin</li>
+            <li>Leave overnight or 20 minutes</li>
+        </ol>
+    </div>
+</div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+    <img src="coconut.jpg">
+    <div class="info">
+        <b>Coconut Oil</b><br><br>
+
+        <b>What to use:</b>
+        <ol>
+            <li>1–2 tsp coconut oil</li>
+        </ol>
+
+        <b>How to make:</b>
+        <ol>
+            <li>Take oil in your hand</li>
+            <li>Gently massage on face</li>
+            <li>Leave overnight</li>
+        </ol>
+    </div>
+</div>
+
+    <!-- Slide 4 -->
+   <div class="slide">
+    <img src="honey.jpg">
+    <div class="info">
+        <b>Honey Remedy</b><br><br>
+
+        <b>What to use:</b>
+        <ol>
+            <li>1 tbsp honey</li>
+        </ol>
+
+        <b>How to make:</b>
+        <ol>
+            <li>Apply directly on face</li>
+            <li>Leave for 15–20 minutes</li>
+            <li>Rinse with warm water</li>
+        </ol>
+    </div>
+</div>
+
+    <!-- Slide 5 -->
+    <div class="slide">
+    <img src="milk.jpg">
+    <div class="info">
+        <b>Milk Remedy</b><br><br>
+
+        <b>What to use:</b>
+        <ol>
+            <li>2 tbsp raw milk</li>
+            <li>Cotton ball</li>
+        </ol>
+
+        <b>How to make:</b>
+        <ol>
+            <li>Dip cotton in milk</li>
+            <li>Apply gently on face</li>
+            <li>Leave for 10 minutes and wash</li>
+        </ol>
+    </div>
+</div>
+
+    <!-- Buttons -->
+    <button class="btn prev" onclick="changeSlide(-1)">❮</button>
+    <button class="btn next" onclick="changeSlide(1)">❯</button>
+
+</div>
+<!-- Back Button -->
+<a href="dry.html" class="back-btn">⬅ Back</a>
+<script>
+    let index = 0;
+    showSlide(index);
+
+    function changeSlide(n) {
+        showSlide(index += n);
+    }
+
+    function showSlide(n) {
+        let slides = document.getElementsByClassName("slide");
+
+        if (n >= slides.length) index = 0;
+        if (n < 0) index = slides.length - 1;
+
+        for (let i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+        }
+
+        slides[index].style.display = "block";
+    }
+</script>
+
+</body>
+</html>
